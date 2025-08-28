@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Table</title>
+  <style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background-color: #f8f9fa;
+        padding: 40px;
+    }
+
+    h2 {
+        text-align: center;
+        color: #2c3e50;
+    }
+
+    table {
+        width: 90%;
+        margin: 20px auto;
+        border-collapse: collapse;
+        background-color: #ffffff;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    th, td {
+        padding: 14px 20px;
+        text-align: center;
+        border-bottom: 1px solid #ddd;
+    }
+
+    th {
+        background-color: #007bff;
+        color: white;
+    }
+
+    tr:hover {
+        background-color: #f1f1f1;
+    }
+
+    @media screen and (max-width: 768px) {
+        table, th, td {
+            font-size: 13px;
+            padding: 10px;
+        }
+    }
+  </style>
+</head>
+<body>
+
+<h2>Admin Table</h2>
+
+<table>
+  <thead>
+  <tr>
+    <th>ID</th>
+    <th>First Name</th>
+    <th>Last Name</th>
+    <th>Phone Number</th>
+    <th>Email ID</th>
+  </tr>
+  </thead>
+  <tbody>
+  <!-- Sample data (can be dynamically rendered in Spring Boot with Thymeleaf) -->
+  <tr>
+    <td>1</td>
+    <td>Suraj</td>
+    <td>Jagdale</td>
+    <td>9876543210</td>
+    <td>suraj@example.com</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Riya</td>
+    <td>Sharma</td>
+    <td>9123456789</td>
+    <td>riya@example.com</td>
+  </tr>
+  </tbody>
+</table>
+
+</body>
+</html>

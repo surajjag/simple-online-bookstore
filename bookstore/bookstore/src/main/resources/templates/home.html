@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Tichkuli Bookstore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+          box-sizing: border-box;
+          margin: 0;
+          padding: 0;
+        }
+        .rightpad{
+         text-align:right;
+        }
+
+        body {
+          font-family: 'Poppins', sans-serif;
+          background-color: #f9f9f9;
+          color: #333;
+          line-height: 1.6;
+        }
+
+        header {
+          background-color: #00274d;
+          color: white;
+          padding: 1.2rem 2rem;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+          display: flex;
+          align-items: center;
+          font-size: 1.5rem;
+          font-weight: 600;
+        }
+
+        .logo img {
+          margin-right: 10px;
+          border-radius: 5px;
+        }
+
+        nav a {
+          color: white;
+          text-decoration: none;
+          margin-left: 1.5rem;
+          font-weight: 500;
+          transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+          color: #ffcc00;
+        }
+
+        .hero {
+          text-align: center;
+          padding: 5rem 2rem;
+          background: linear-gradient(to right, #e6f0ff, #ffffff);
+        }
+
+        .hero h1 {
+          font-size: 3rem;
+          color: #00274d;
+          margin-bottom: 1rem;
+        }
+
+        .hero p {
+          font-size: 1.2rem;
+          color: #444;
+          margin-bottom: 2rem;
+        }
+
+        .hero img {
+          width: 250px;
+          border-radius: 10px;
+          box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        footer {
+          background-color: #00274d;
+          color: white;
+          text-align: center;
+          padding: 1rem;
+          margin-top: 3rem;
+        }
+
+        @media (max-width: 600px) {
+          .hero h1 {
+            font-size: 2rem;
+          }
+
+          nav a {
+            margin-left: 0.8rem;
+            font-size: 0.9rem;
+          }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="/img.png" alt="Logo" width="50" height="50" >
+        MyBookstore
+    </div>
+    <nav>
+        <a href="/"><i class="fa-solid fa-house"></i></a>
+        <a href="/shop">Shop</a>
+        <a href="/create">Create Account</a>
+        <a href="/login">Login</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to TICHKULI_Bookstore!</h1>
+    <p>Your one-stop destination for all kinds of books.</p>
+</section>
+<div class="logo" STYLE="padding-left:150px">
+    <div class="logo">
+    <center>
+    <a href="/login">
+        <img src="/login1.png"  width="70" height="70"   ></a>
+    <h2>login</h2>
+        </a>
+    </center>
+
+    </div>
+    <div STYLE="padding-left:100px">
+
+        <center>
+            <a href="/table">
+                <img src="/cart1.png"  width="70" height="70" >
+            </a>
+                <h2>SHOP</h2>
+        </center>
+
+    </div>
+    <div STYLE="padding-left:100px">
+        <center>
+            <a href="/table">
+                <img src="/newbook.png"  width="70" height="70"  ></a>
+                <h2>New Book</h2>
+            </a>
+        </center>
+    </div>
+    <div STYLE="padding-left:100px">
+         <center>
+        <a href="/contact" >
+            <img src="/contact.png"  width="70" height="70"  ></a>
+            <h2>Contact Us</h2>
+         </a>
+         </center>
+    </div>
+    <!--<button onclick="location.href='/table'">Open Table</button>-->
+    <div STYLE="padding-left:100px">
+        <center>
+            <a href="/table" >
+                <img src="/table.png"  width="70" height="70"  ></a>
+            <h2>Table</h2>
+            </a>
+        </center>
+    </div>
+    <div STYLE="padding-left:100px">
+        <center>
+            <a href="/AdminWeb" >
+                <img src="/Users.png"  width="70" height="70"  ></a>
+            <h2>Users</h2>
+            </a>
+        </center>
+    </div>
+
+
+</div>
+
+
+
+
+<footer>
+    &copy; 2025 Tichkuli Bookstore. All rights reserved.
+</footer>
+
+</body>
+</html>
+
